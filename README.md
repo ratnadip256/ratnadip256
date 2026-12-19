@@ -1,78 +1,95 @@
-# 💫 Hi 👋, I'm Ratnadip Shit
-Email Me 👉 ✉️ ratnadipshit44@gmail.com For Collaboration/Project or Anything Else. 😊😊
-
-💻 I’m currently working on developing scalable and interactive web applications.
-
-🤝 I’m looking to collaborate on innovative frontend engineering projects.
-
-⚙️ I’m currently learning Full Stack Development.
-
-📌 Ask me about C, C++, HTML, CSS,  JavaScript, React and frontend architecture.
-
-🚀 Fun fact: I enjoy turning complex ideas into clean, functional, and dynamic user experiences.
-
-
-
-# 💻 Tech Stack:
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000.svg?style=for-the-badge&logo=mongoose&logoColor=white)
-
-![JWT](https://img.shields.io/badge/JWT-black.svg?style=for-the-badge&logo=JSON%20web%20tokens)
-![Axios](https://img.shields.io/badge/Axios-671ddf.svg?style=for-the-badge&logo=axios&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-02569B.svg?style=for-the-badge)
-
-![Git](https://img.shields.io/badge/GIT-F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5.svg?style=for-the-badge&logo=cloudinary&logoColor=white)
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ratnadip-shit-1007a7325/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/ratnadipshit) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ratnadipshit44@gmail.com) 
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-vercel.zcy.dev/api?username=ratnadip256&show_icons=true&theme=radical&hide_border=false" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-vercel.zcy.dev/api/top-langs/?username=ratnadip256&layout=compact&theme=radical&hide_border=false" />
-</p>
-
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="./profile/stats.svg" />
-  <img src="./profile/top-langs.svg" />
-</p>
-
-</div><br>
-<!-- Snake Game Repo View -->
-
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<h1>Ratnadip Shit</h1>
+<p><b>Frontend or full-stack engineer</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=JavaScript%20%C2%B7%20HTML%20%C2%B7%20Handlebars%20%C2%B7%20CSS" alt="" /></a></p>
+<p><a href="https://github.com/ratnadip256"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
+<p><img src="https://komarev.com/ghpvc/?username=ratnadip256&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/ratnadip256?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/ratnadip256?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
 </div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## About
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ratnadip256&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<table>
+<tbody>
+<tr><td align="left"><b>Core stack</b></td><td align="left">JavaScript · HTML · Handlebars · CSS · TypeScript</td></tr>
+<tr><td align="left"><b>On GitHub</b></td><td align="left">6 repositories · 0 stars · 45 contributions this year</td></tr>
+</tbody>
+</table>
 
----
-[![](https://visitcount.itsvg.in/api?id=ratnadip256&icon=0&color=0)](https://visitcount.itsvg.in)
+## Featured projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### <a href="https://github.com/ratnadip256/todolistapp">todolistapp</a>
+
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">HTML</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/ratnadip256/todolistapp">todolistapp</a></td></tr>
+</tbody>
+</table>
+
+### <a href="https://github.com/ratnadip256/Travelia">Travelia</a>
+
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/ratnadip256/Travelia">Travelia</a></td></tr>
+</tbody>
+</table>
+
+### <a href="https://github.com/ratnadip256/Movie-Project-Frontend">Movie-Project-Frontend</a>
+
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/ratnadip256/Movie-Project-Frontend">Movie-Project-Frontend</a></td></tr>
+</tbody>
+</table>
+
+### <a href="https://github.com/ratnadip256/Movie-Project-Backend">Movie-Project-Backend</a>
+
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">JavaScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/ratnadip256/Movie-Project-Backend">Movie-Project-Backend</a></td></tr>
+</tbody>
+</table>
+
+## Skills
+
+### Languages
+
+<p><img src="https://skillicons.dev/icons?i=javascript,typescript&theme=dark&perline=12" alt="JavaScript, TypeScript" /></p>
+
+### Frontend
+
+<p><img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=12" alt="HTML, CSS" /></p>
+
+### Also
+
+<kbd>Handlebars</kbd>
+
+## GitHub activity
+
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">45</td><td align="right">0 days</td><td align="right">3 days</td><td align="right">0</td><td align="right">6</td></tr>
+</tbody>
+</table>
+
+<sub>Top languages</sub><br />
+<b>JavaScript</b> 88% &nbsp;·&nbsp; <b>HTML</b> 8% &nbsp;·&nbsp; <b>Handlebars</b> 2% &nbsp;·&nbsp; <b>CSS</b> 1%
+
+## Contact
+
+<a href="https://github.com/ratnadip256">GitHub</a>
+
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+
+<sub>Résumé README · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ratnadip256">GitSkins</a></sub>
